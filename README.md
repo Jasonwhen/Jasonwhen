@@ -1,16 +1,29 @@
-## Hi there 👋
+# Jason Nguyen
 
-<!--
-**Jasonwhen/Jasonwhen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data engineering · Applied analytics**
 
-Here are some ideas to get you started:
+I'm completing an M.S. in Data Science at Boston University. I build data pipelines, organize data for analysis, and use statistics to check that the results hold up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Add links here when ready: [Portfolio](https://YOUR-USERNAME.github.io) · [LinkedIn](YOUR-LINKEDIN-URL) -->
+
+## Selected projects
+
+| Project | What I worked on | Tools |
+| :--- | :--- | :--- |
+| **Health Events ETL** | Built an event data model and hourly fact tables for regions, clinics, and hospitals. The reporting layer summarizes severity trends, capacity, and escalation rates. | Python, SQL, ORM, dimensional modeling |
+| **Laundering the Arbitrage Way** | Team project using nearly 180 million synthetic transactions. We joined exchange rates, compared transaction patterns, and evaluated whether adding currency features improved detection on held-out dates. | PySpark, Dataproc, GCS, Spark MLlib |
+| **Act On Mass: House Roll Call Tracker** | Worked with a Boston University Spark! team to turn roll-call data into structured tables and a searchable dashboard for legislator votes, missed votes, and bill topics. | Data cleaning, reporting datasets, Looker Studio |
+| **Deep Learning Experiments** | Built course projects in image classification, mathematical sequence modeling, and image generation. | Python, PyTorch, CNNs, Transformers, diffusion |
+
+<!-- When a project repo is ready, replace **Project title** above with **[Project title](https://github.com/YOUR-USERNAME/REPO-NAME)**. -->
+
+## Tools I work with
+
+- **Data engineering:** Python, SQL, PySpark, Google Cloud Storage, Dataproc, Parquet
+- **Analysis and modeling:** pandas, NumPy, scikit-learn, PyTorch, R
+- **Reporting:** Looker Studio, Tableau, Jupyter
+
+## Education
+
+**Boston University** — M.S. in Data Science, expected December 2026  
+**University of South Carolina** — B.S. in Statistics, minor in Computer Science
